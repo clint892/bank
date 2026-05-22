@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --background: 220 20% 4%;
+    --foreground: 40 10% 96%;
+    --card: 220 25% 7%;
+    --card-foreground: 40 10% 96%;
+    --popover: 220 25% 7%;
+    --popover-foreground: 40 10% 96%;
+    --primary: 43 72% 52%;
+    --primary-foreground: 220 20% 4%;
+    --secondary: 214 60% 14%;
+    --secondary-foreground: 40 10% 96%;
+    --muted: 214 40% 12%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 214 60% 14%;
+    --accent-foreground: 43 72% 52%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 30% 16%;
+    --input: 214 30% 16%;
+    --ring: 43 72% 52%;
+    --chart-1: 43 72% 52%;
+    --chart-2: 214 60% 40%;
+    --chart-3: 160 60% 45%;
+    --chart-4: 0 70% 55%;
+    --chart-5: 280 65% 60%;
+    --radius: 0.5rem;
+    --sidebar-background: 220 25% 5%;
+    --sidebar-foreground: 40 10% 96%;
+    --sidebar-primary: 43 72% 52%;
+    --sidebar-primary-foreground: 220 20% 4%;
+    --sidebar-accent: 214 60% 14%;
+    --sidebar-accent-foreground: 40 10% 96%;
+    --sidebar-border: 214 30% 16%;
+    --sidebar-ring: 43 72% 52%;
+  }
+
+  .dark {
+    --background: 220 20% 4%;
+    --foreground: 40 10% 96%;
+    --card: 220 25% 7%;
+    --card-foreground: 40 10% 96%;
+    --popover: 220 25% 7%;
+    --popover-foreground: 40 10% 96%;
+    --primary: 43 72% 52%;
+    --primary-foreground: 220 20% 4%;
+    --secondary: 214 60% 14%;
+    --secondary-foreground: 40 10% 96%;
+    --muted: 214 40% 12%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 214 60% 14%;
+    --accent-foreground: 43 72% 52%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 30% 16%;
+    --input: 214 30% 16%;
+    --ring: 43 72% 52%;
+    --chart-1: 43 72% 52%;
+    --chart-2: 214 60% 40%;
+    --chart-3: 160 60% 45%;
+    --chart-4: 0 70% 55%;
+    --chart-5: 280 65% 60%;
+    --sidebar-background: 220 25% 5%;
+    --sidebar-foreground: 40 10% 96%;
+    --sidebar-primary: 43 72% 52%;
+    --sidebar-primary-foreground: 220 20% 4%;
+    --sidebar-accent: 214 60% 14%;
+    --sidebar-accent-foreground: 40 10% 96%;
+    --sidebar-border: 214 30% 16%;
+    --sidebar-ring: 43 72% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(220 25% 7%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(214 30% 20%);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(43 72% 52%);
+}
